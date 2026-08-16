@@ -1,0 +1,209 @@
+{
+  "comment": "Store registry for Price Scanner. To add a store: add an entry with an engine (shopify | woocommerce | magento | html | link_only | custom). 'custom' loads stores/custom/<id>.py. Set enabled:false to hide a store. A copy of this file placed next to PriceScanner.exe overrides the bundled one - no rebuild needed.",
+  "stores": [
+    {
+      "id": "wootware",
+      "name": "Wootware",
+      "category": "IT specialists",
+      "engine": "custom",
+      "config": {"base_url": "https://www.wootware.co.za", "search_url": "/catalogsearch/result/?q={q}"}
+    },
+    {
+      "id": "evetech",
+      "name": "Evetech",
+      "category": "IT specialists",
+      "engine": "link_only",
+      "config": {
+        "base_url": "https://www.evetech.co.za",
+        "search_url": "/search?query={q}",
+        "note": "Evetech search only renders in a real browser"
+      }
+    },
+    {
+      "id": "dreamware",
+      "name": "Dreamware Tech",
+      "category": "IT specialists",
+      "engine": "link_only",
+      "config": {
+        "base_url": "https://www.dreamwaretech.co.za",
+        "search_url": "/search/?term={q}",
+        "note": "Dreamware search results load via scripts - open in browser"
+      }
+    },
+    {
+      "id": "takealot",
+      "name": "Takealot",
+      "category": "General retail",
+      "engine": "custom",
+      "config": {"base_url": "https://www.takealot.com", "search_url": "/all?qsearch={q}"}
+    },
+    {
+      "id": "makro",
+      "name": "Makro",
+      "category": "General retail",
+      "engine": "html",
+      "config": {
+        "base_url": "https://www.makro.co.za",
+        "search_url": "/search?q={q}",
+        "sel_item": "div._4ddWXP",
+        "sel_title": "a.s1Q9rs",
+        "sel_price": "div._30jeq3",
+        "sel_url": "a.s1Q9rs"
+      }
+    },
+    {
+      "id": "incredible",
+      "name": "Incredible Connection",
+      "category": "General retail",
+      "engine": "magento",
+      "config": {"base_url": "https://www.incredible.co.za", "search_url": "/catalogsearch/result/?q={q}"}
+    },
+    {
+      "id": "game",
+      "name": "Game",
+      "category": "General retail",
+      "engine": "link_only",
+      "config": {
+        "base_url": "https://www.game.co.za",
+        "search_url": "/search?q={q}",
+        "note": "Game uses bot protection - open in browser"
+      }
+    },
+    {
+      "id": "amazon_za",
+      "name": "Amazon South Africa",
+      "category": "General retail",
+      "engine": "link_only",
+      "config": {
+        "base_url": "https://www.amazon.co.za",
+        "search_url": "/s?k={q}",
+        "note": "Amazon blocks automated access - open in browser"
+      }
+    },
+    {
+      "id": "computermania",
+      "name": "Computer Mania",
+      "category": "IT chains",
+      "engine": "shopify",
+      "config": {"base_url": "https://computermania.co.za", "search_url": "/search?q={q}"}
+    },
+    {
+      "id": "matrixwarehouse",
+      "name": "Matrix Warehouse",
+      "category": "IT chains",
+      "engine": "shopify",
+      "config": {"base_url": "https://matrixwarehouse.co.za", "search_url": "/search?q={q}"}
+    },
+    {
+      "id": "firstshop",
+      "name": "First Shop",
+      "category": "IT chains",
+      "engine": "shopify",
+      "config": {"base_url": "https://www.firstshop.co.za", "search_url": "/search?q={q}"}
+    },
+    {
+      "id": "pcinternational",
+      "name": "PC International",
+      "category": "IT chains",
+      "engine": "woocommerce",
+      "config": {"base_url": "https://pcinternational.co.za", "search_url": "/?s={q}&post_type=product"}
+    },
+    {
+      "id": "pcshopper",
+      "name": "PC Shopper",
+      "category": "IT chains",
+      "engine": "woocommerce",
+      "config": {"base_url": "https://www.pcshopper.co.za", "search_url": "/?s={q}&post_type=product"}
+    },
+    {
+      "id": "geewiz",
+      "name": "GeeWiz",
+      "category": "Extras",
+      "engine": "html",
+      "config": {
+        "base_url": "https://www.geewiz.co.za",
+        "search_url": "/search?controller=search&s={q}",
+        "sel_item": "article.product-miniature",
+        "sel_title": ".product-title a, h3 a",
+        "sel_price": ".price, .product-price",
+        "sel_url": ".product-title a, a.thumbnail"
+      }
+    },
+    {
+      "id": "loot",
+      "name": "Loot",
+      "category": "Extras",
+      "engine": "custom",
+      "config": {"base_url": "https://www.loot.co.za", "search_url": "/search?cat=b&terms={q}"}
+    },
+    {
+      "id": "hificorp",
+      "name": "HiFi Corp",
+      "category": "Extras",
+      "engine": "magento",
+      "config": {"base_url": "https://www.hificorp.co.za", "search_url": "/catalogsearch/result/?q={q}"}
+    },
+    {
+      "id": "esquire",
+      "name": "Esquire",
+      "category": "Distributors",
+      "engine": "custom",
+      "config": {"base_url": "https://www.esquire.co.za", "search_url": "/search?searchText={q}"}
+    },
+    {
+      "id": "scoop",
+      "name": "Scoop",
+      "category": "Distributors",
+      "engine": "magento",
+      "config": {"base_url": "https://www.scoop.co.za", "impersonate": true, "search_url": "/catalogsearch/result/?q={q}"}
+    },
+    {
+      "id": "miro",
+      "name": "Miro",
+      "category": "Distributors",
+      "engine": "html",
+      "config": {
+        "base_url": "https://miro.co.za",
+        "search_url": "/search?controller=search&s={q}",
+        "sel_item": "article.product-miniature",
+        "sel_title": ".product-title a, h3 a",
+        "sel_price": ".price, .product-price",
+        "sel_url": ".product-title a, a.thumbnail"
+      }
+    },
+    {
+      "id": "linkqage",
+      "name": "Linkqage",
+      "category": "Distributors",
+      "engine": "woocommerce",
+      "config": {"base_url": "https://www.linkqage.com", "search_url": "/?s={q}&post_type=product"}
+    },
+    {
+      "id": "chafrica",
+      "name": "CH Africa",
+      "category": "Distributors",
+      "engine": "html",
+      "config": {
+        "base_url": "https://www.chafrica.co.za",
+        "search_url": "/products/browse?keywords={q}",
+        "sel_item": "div.product-box",
+        "sel_title": "h3",
+        "sel_price": ".product-box-price",
+        "sel_url": "a.product-box",
+        "sel_availability": ".product-badge-inner"
+      }
+    },
+    {
+      "id": "rebeltech",
+      "name": "Rebel Tech",
+      "category": "IT specialists",
+      "engine": "link_only",
+      "enabled": false,
+      "config": {
+        "base_url": "https://www.rebeltech.co.za",
+        "search_url": "/",
+        "note": "Rebel Tech has closed down (site shows farewell notice, July 2026)"
+      }
+    }
+  ]
+}
